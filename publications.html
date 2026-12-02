@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Publications — PCRI</title><meta name="description" content="Publications by PCRI Principal Investigator Carlos Acosta-Batista, MD: research articles, letters, case reports, preprints and datasets.">
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><img src="logo.png" alt="PCRI logo"><span>Primary Care – Research Initiative<small>Miami Lakes, Florida</small></span></a>
+<nav aria-label="Main"><a href="index.html">Home</a><a href="research.html">Research</a><a href="publications.html" aria-current="page">Publications</a><a href="about.html">About</a><a href="collaborate.html">Collaborate</a></nav>
+</div></header>
+<main>
+<style>.pubs{--bg:#fbfaf7;--panel:#fff;--ink:#1d2350;--mut:#525a72;--line:#e3e1da;--amb:#00877d;--amb2:#00756c;--ambsoft:#e3f3f1;--c1:#3A4283;--c2:#00877d;--c3:#8c96ad;--c4:#d6d3ca}
+.pubs .btn:focus-visible,.pubs .chip:focus-visible,.pubs input:focus-visible{outline:3px solid var(--amb);outline-offset:2px}
+.pubs .stats{display:flex;flex-wrap:wrap;gap:30px;margin-top:30px}
+.pubs .stat b{display:block;font:700 36px/1 Lora,Georgia,serif}
+.pubs .stat span{font-size:14px;color:var(--mut)}
+.pubs .fig{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px 20px 14px}
+.pubs .fig h2{font:600 15px/1.3 Inter,sans-serif;margin:0 0 14px}
+.pubs .bars{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:6px;align-items:end;height:210px}
+.pubs .col{display:flex;flex-direction:column-reverse;height:100%;gap:2px}
+.pubs .seg{border-radius:3px}
+.pubs .yl{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:6px;font-size:12px;color:var(--mut);text-align:center;margin-top:6px}
+.pubs .key{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--mut);margin-top:12px}
+.pubs .key i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.pubs h2.s{font:700 clamp(26px,3vw,32px)/1.1 Lora,Georgia,serif;margin:0 0 18px}
+.pubs .tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:16px}
+.pubs .chip{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:500 15px Inter,sans-serif;cursor:pointer}
+.pubs .chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.pubs input[type=search]{flex:1 1 220px;min-height:44px;font-size:16px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--ink)}
+.pubs .yr{font:700 22px Lora,Georgia,serif;margin:28px 0 6px;padding-bottom:6px;border-bottom:2px solid var(--ink)}
+.pubs .it{padding:14px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px}
+.pubs .it .ti{font-weight:600;font-size:17px;line-height:1.4}
+.pubs .it .au{color:var(--mut);font-size:14.5px}
+.pubs .it .au b{color:var(--ink);font-weight:600}
+.pubs .it .jr{font-size:14.5px;font-style:italic}
+.pubs .tags{grid-column:2;grid-row:1/5;display:flex;flex-direction:column;gap:6px;align-items:flex-end}
+.pubs .tag{font-size:12.5px;font-weight:600;padding:3px 9px;border-radius:6px;background:var(--panel);border:1px solid var(--line);color:var(--mut);white-space:nowrap}
+.pubs .tag.pm{background:var(--ambsoft);border-color:transparent;color:var(--amb2)}
+.pubs .lk{display:flex;flex-wrap:wrap;gap:14px;font-size:14px}
+.pubs .lk a{color:var(--amb2);font-weight:600;text-underline-offset:3px}
+.pubs .empty{color:var(--mut);padding:24px 0}
+@media(max-width:520px){.pubs .it{grid-template-columns:minmax(0,1fr)}
+.pubs .tags{grid-column:1;grid-row:auto;flex-direction:row;flex-wrap:wrap;align-items:flex-start}
+.pubs .yl span:nth-child(even){visibility:hidden}}
+.pubs .seg{animation:g .7s ease-out both;transform-origin:bottom}
+.pubs from{transform:scaleY(0)}
+.pubs .phd{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:end}@media(max-width:860px){.pubs .phd{grid-template-columns:minmax(0,1fr)}}</style>
+<div class="pubs">
+<section class="band"><div class="wrap phd">
+<div><h1>Publications</h1>
+<p class="lead">Peer-reviewed work led or co-authored by PCRI’s Principal Investigator, Carlos Acosta-Batista, MD, with residents, physicians and students across our research lines.</p>
+<div class="stats" id="stats"></div></div>
+<div class="fig" role="img" aria-label="Publications per year by type, 2015 to 2026">
+<h2>Publications per year</h2>
+<div class="bars" id="bars"></div><div class="yl" id="yl"></div>
+<div class="key" id="key"></div>
+</div>
+</div></section>
+<section class="band" style="padding-top:0"><div class="wrap">
+<div class="tools" role="group" aria-label="Filter publications" id="chips"></div>
+<div class="tools"><input type="search" id="q" placeholder="Search titles, journals or co-authors" aria-label="Search publications"></div>
+<div id="list" aria-live="polite"></div>
+<div id="data"></div>
+<p class="mut" style="font-size:14px;margin-top:28px">Sources: PubMed (“Acosta-Batista C[au]”), Google Scholar, ORCID 0000-0003-4409-5753 and Crossref, checked 1 December 2026. Items marked “PubMed” are indexed in PubMed.</p>
+</div></section>
+</div>
+<script>
+{
+const DATA={"p":[
+{"y":2026,"t":"letter","ti":"Tuberculosis Detection with MiniDock MTB","a":"Acosta-Batista C","j":"N Engl J Med 2026;395(7):726","doi":"10.1056/NEJMc2607455","pmid":"42585659"},
+{"y":2026,"t":"letter","ti":"Referral in Mild Cognitive Impairment: Subjectivity or Uncalibrated Prudence?","a":"Acosta-Batista C","j":"Acta Med Port 2026;39(9):585-586","doi":"10.20344/amp.24450","pmid":"42697873"},
+{"y":2026,"t":"case","ti":"Left Ventricular Noncompaction Cardiomyopathy and Thromboembolic Complications: A Case Report and Focused Review of the Literature","a":"Almaguer Gongora LA, Shimon S, Remedios Carbonell LE, Gonzalez G, Acosta-Batista C, Velasquez JC","j":"Perm J 2026 (online ahead of print)","doi":"10.7812/TPP/26.117","pmid":"42958876"},
+{"y":2026,"t":"research","ti":"Heart Failure Mortality Before and After COVID-19: Demographic Variations and Urbanization Patterns in the United States (2018-2023)","a":"López Sánchez A, Ferrer Orozco L, Perez Valdivia ED, …, Acosta-Batista C","j":"Cureus 2026;18(10):e117568","doi":"10.7759/cureus.117568","pmid":"42996381"},
+{"y":2026,"t":"research","ti":"Impact of the COVID-19 Pandemic on Chronic Liver Disease and Cirrhosis Mortality in the United States: A Divergent Trend Analysis by Underlying Etiology (2018-2024)","a":"Blanco Espinosa E, Mori Gonzalez Y, Patterson L, …, Acosta-Batista C","j":"Cureus 2026;18(9):e116773","doi":"10.7759/cureus.116773","pmid":"42921491"},
+{"y":2026,"t":"research","ti":"Beyond the Hospital: Spatial Inequality and Structural Divergence in Stroke Mortality Across the United States (2020-2024)","a":"Acosta-Batista C, Sibello Deustua S, Perez Santiago M, et al.","j":"Cureus 2026;18(9):e116643","doi":"10.7759/cureus.116643","pmid":"42769848"},
+{"y":2026,"t":"research","ti":"Financial Toxicity and Coronary Heart Disease: A Dual-Level Cross-Sectional and Spatial Analysis of Adults in the United States, 2022-2024","a":"Acosta-Batista C, Verrier Maden K, Morera Gomez R, et al.","j":"Cureus 2026;18(7):e112164","doi":"10.7759/cureus.112164","pmid":"42559658"},
+{"y":2026,"t":"letter","ti":"Quantifying the “glass ceiling”: the versatility of the Gini Coefficient in medical education","a":"Acosta-Batista C","j":"Can Med Educ J 2026;17(3):119-120","doi":"10.36834/2w8qvx35","pmid":"42436924"},
+{"y":2026,"t":"letter","ti":"Quantifying the Disrupted Pathway: The Representation Gap for Hispanics/Latinos in Academic Family Medicine Leadership","a":"Acosta-Batista C","j":"Fam Med 2026;58(7):538-539","doi":"10.22454/FamMed.2026.525528","pmid":"42308634"},
+{"y":2026,"t":"preprint","ti":"Postoperative Atrial Fibrillation After Coronary Artery Bypass Grafting and Its Association with Length of Stay, Discharge Disposition, and 90-Day Outcomes","a":"Almaguer Gongora LA, Reinhardt ME, Jimenez MJ, Remedios Carbonell LE, Mohan P, Padron D, Camejo J, Acosta-Batista C, Reyes B","j":"medRxiv 2026 (preprint, not peer reviewed)","doi":"10.64898/2026.06.23.26356270","pmid":""},
+{"y":2026,"t":"letter","ti":"Beyond clinical skills: assessing prudent ethical competence for underserved populations","a":"Acosta-Batista C","j":"Can Med Educ J 2026;17(2):113-115","doi":"10.36834/cmej.82718","pmid":"42254951"},
+{"y":2026,"t":"research","ti":"Racial and Ethnic Disparities in Cost-Related Healthcare Access Barriers in Florida (2012-2024): A Joinpoint Regression and Bayesian Analysis","a":"Acosta-Batista C, Pena Reina BD, Romero JS, et al.","j":"Cureus 2026;18(3):e105645","doi":"10.7759/cureus.105645","pmid":"42022706"},
+{"y":2026,"t":"letter","ti":"Revisiting the healthy immigrant paradox in mental health: a Bayesian approach (in Spanish)","a":"Acosta-Batista C","j":"Gac Sanit 2026;40:102576","doi":"10.1016/j.gaceta.2026.102576","pmid":"41775019"},
+{"y":2026,"t":"research","ti":"The Resilience of the Hispanic Paradox: An Ecological Study of Cultural Density, Poverty, and Mortality in Florida (2020-2024)","a":"Acosta-Batista C, Rios-Alonso D, Verrier Maden K, et al.","j":"Cureus 2026;18(2):e103269","doi":"10.7759/cureus.103269","pmid":"41822657"},
+{"y":2026,"t":"letter","ti":"Geography Is Not Destiny: A Bayesian Reassurance for Future Rural Physicians","a":"Acosta-Batista C","j":"PRiMER 2026;10:5","doi":"10.22454/PRiMER.2026.588711","pmid":"41883934"},
+{"y":2025,"t":"preprint","ti":"From Unpowered to Actionable: A Bayesian Framework for Evaluating Micro-Cohorts in Graduate Medical Education","a":"Acosta-Batista C","j":"medRxiv 2025 (preprint, not peer reviewed)","doi":"10.1101/2025.11.21.25340770","pmid":""},
+{"y":2021,"t":"research","ti":"Reconstrucción mamaria poscáncer en el Instituto Nacional de Oncología y Radiobiología de Cuba","a":"Sánchez Wals L, Azaín Ayala ME, Gómez Vázquez PP, Acosta-Batista C, Chang Monteagudo A","j":"Cir Plást Iberolatinoam 2021;47(1):49-58","doi":"10.4321/s0376-78922021000100007","pmid":""},
+{"y":2019,"t":"research","ti":"Introduction of Application of Gini Coefficient to Heart Rate Variability Spectrum for Mental Stress Evaluation","a":"Sánchez-Hechavarría ME, Ghiya S, Carrazana-Escalona R, …, Acosta-Batista C, Saá-Muñoz NA","j":"Arq Bras Cardiol 2019;113(4):725-733","doi":"10.5935/abc.20190185","pmid":"31508693"},
+{"y":2019,"t":"research","ti":"Nueva metodología para medir simetría frontal en pacientes reconstruidas por cáncer de mama","a":"Sánchez Wals L, Acosta-Batista C, Vera Pérez OL, Lence Anta JJ, Marcasciano M","j":"Rev Senol Patol Mamar 2019;32(4):133-139","doi":"10.1016/j.senol.2019.09.002","pmid":""},
+{"y":2018,"t":"research","ti":"Análisis bibliométrico de MEDICC Review. Período 2010-2015","a":"Corrales-Reyes IE, Acosta-Batista C, Reyes-Pérez JJ, Fornaris-Cedeño Y","j":"Educ Med 2018;19(S3):325-334","doi":"10.1016/j.edumed.2017.04.015","pmid":""},
+{"y":2018,"t":"research","ti":"Panorama de las revistas estudiantiles cubanas 2005-2015. Primera parte: análisis bibliométrico","a":"Garcia-Rivero AA, Gonzalez-Argote J, Acosta-Batista C","j":"Educ Med 2018;19(S2):147-152","doi":"10.1016/j.edumed.2016.12.003","pmid":""},
+{"y":2017,"t":"letter","ti":"H5-Index of Ibero-Latin American journals on Plastic Surgery and Burns","a":"Acosta-Batista C, Mullings-Pérez R","j":"Rev Bras Cir Plást 2017;32(3):467-468","doi":"10.5935/2177-1235.2017rbcp0076","pmid":""},
+{"y":2016,"t":"letter","ti":"Medwave scientometric indicators in Scopus and future challenges","a":"Acosta-Batista C, Mullings-Pérez R","j":"Medwave 2016;16(9):e6575","doi":"10.5867/medwave.2016.09.6575","pmid":"27813506"},
+{"y":2015,"t":"research","ti":"Caracterización de malformaciones congénitas en recién nacidos vivos","a":"","j":"MediSur 2015","doi":"","pmid":""}],
+"d":[{"y":2026,"ti":"Re-análisis bayesiano de la salud mental en inmigrantes latinoamericanos en España (2014-2020): reporte estadístico suplementario","doi":"10.5281/zenodo.18128838"},{"y":2025,"ti":"Dataset and Statistical Output: Financial Barriers and Depression among Florida Hispanics (2022-2023)","doi":"10.5281/zenodo.18028630"},{"y":2025,"ti":"Reproducibility Files: Negative Binomial Regression Analysis of Citation Determinants in Educación Médica Superior","doi":"10.5281/zenodo.17706031"}]};
+const T={research:["Research articles","var(--c1)"],letter:["Letters & commentary","var(--c2)"],case:["Case reports","var(--c3)"],preprint:["Preprints","var(--c4)"]};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const P=DATA.p,yrs=[];for(let y=2015;y<=2026;y++)yrs.push(y);
+const cnt=(y,t)=>P.filter(p=>p.y==y&&(!t||p.t==t)).length;
+const max=Math.max(...yrs.map(y=>cnt(y)));
+document.getElementById('bars').innerHTML=yrs.map(y=>`<div class="col" title="${y}: ${cnt(y)}">${Object.keys(T).map(t=>{const n=cnt(y,t);return n?`<div class="seg" style="height:${n/max*100}%;background:${T[t][1]}"></div>`:''}).join('')}</div>`).join('');
+document.getElementById('yl').innerHTML=yrs.map(y=>`<span>’${String(y).slice(2)}</span>`).join('');
+document.getElementById('key').innerHTML=Object.values(T).map(([n,c])=>`<span><i style="background:${c}"></i>${n}</span>`).join('');
+const pre=P.filter(p=>p.t==="preprint").length,pub=P.length-pre,pm=P.filter(p=>p.pmid).length;
+document.getElementById('stats').innerHTML=[[pub,"published works"],[pm,"indexed in PubMed"],[pre,"preprints"]].map(([n,l])=>`<div class="stat"><b>${n}</b><span>${l}</span></div>`).join('');
+const F=[["all","All"],["pubmed","PubMed-indexed"],...Object.entries(T).map(([k,v])=>[k,v[0]]),["data","Datasets"]];
+let f="all";try{f=localStorage.getItem('pubf2')||"all"}catch(e){}
+const chips=document.getElementById('chips'),q=document.getElementById('q'),list=document.getElementById('list'),dat=document.getElementById('data');
+const me=a=>esc(a).replace("Acosta-Batista C","<b>Acosta-Batista C</b>");
+function render(){
+ chips.innerHTML=F.map(([k,n])=>`<button class="chip" data-k="${k}" aria-pressed="${k===f}">${n}</button>`).join('');
+ const s=q.value.trim().toLowerCase();
+ if(f==="data"){list.innerHTML='';const D=DATA.d.filter(d=>!s||d.ti.toLowerCase().includes(s));dat.innerHTML=`<div class="yr">Datasets and reproducibility files (Zenodo)</div>`+(D.length?D.map(d=>`<div class="it"><div class="ti">${esc(d.ti)}</div><div class="jr">Zenodo ${d.y}</div><div class="lk"><a href="https://doi.org/${esc(d.doi)}">doi:${esc(d.doi)}</a></div><div class="tags"><span class="tag">Dataset</span></div></div>`).join(''):'<p class="empty">No datasets match this search.</p>');return}
+ dat.innerHTML='';
+ const L=P.filter(p=>(f==="all"||(f==="pubmed"?p.pmid:p.t===f))&&(!s||(p.ti+" "+p.j+" "+p.a).toLowerCase().includes(s)));
+ if(!L.length){list.innerHTML='<p class="empty">No publications match this filter.</p>';return}
+ const ys=[...new Set(L.map(p=>p.y))].sort((a,b)=>b-a);
+ list.innerHTML=ys.map(y=>`<div class="yr">${y}</div>`+L.filter(p=>p.y==y).map(p=>`<div class="it"><div class="ti">${esc(p.ti)}</div>${p.a?`<div class="au">${me(p.a)}</div>`:''}<div class="jr">${esc(p.j)}</div><div class="lk">${p.doi?`<a href="https://doi.org/${esc(p.doi)}">doi:${esc(p.doi)}</a>`:''}${p.pmid?`<a href="https://pubmed.ncbi.nlm.nih.gov/${esc(p.pmid)}/">PMID ${esc(p.pmid)}</a>`:''}</div><div class="tags">${p.pmid?'<span class="tag pm">PubMed</span>':''}<span class="tag">${T[p.t][0]}</span></div></div>`).join('')).join('');
+}
+chips.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;f=b.dataset.k;try{localStorage.setItem('pubf2',f)}catch(e){}render()});
+q.addEventListener('input',render);
+render();
+}
+</script>
+</main>
+<footer><div class="wrap">
+<div><h3>Primary Care – Research Initiative (PCRI)</h3><p>Independent, non-commercial research organization dedicated to health equity.</p><p>ROR ID: <a href="https://ror.org/04qcj3c26">04qcj3c26</a></p></div>
+<div><h3>Contact</h3><p><a href="mailto:carlos.acosta@pcri-research.org">carlos.acosta@pcri-research.org</a></p><p>(786) 395-6656</p><p>Miami Lakes, FL 33014, United States</p></div>
+<div><h3>Hours</h3><p>Monday – Friday, 9:00 AM – 5:00 PM (EST)</p><p>Research inquiries by appointment only.</p></div>
+</div><div class="wrap legal">© 2026 Primary Care – Research Initiative (PCRI). All rights reserved.</div></footer>
+</body></html>
